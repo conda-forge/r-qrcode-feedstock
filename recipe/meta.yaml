@@ -3,7 +3,7 @@
 
 package:
   name: r-qrcode
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 98a70dda52f0a08f9592c03edb00837b2d35aaa5b7132ccbc812d6b378a8ea4b
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
